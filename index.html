@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Saymon Silva | Desenvolvedor Web</title>
+    <meta
+      name="description"
+      content="Portfólio de desenvolvimento web com landing pages, sites responsivos e experiências modernas focadas em performance, SEO e conversão."
+    />
+    <meta
+      name="keywords"
+      content="desenvolvedor web, landing pages, portfolio, react, javascript, seo, sites responsivos"
+    />
+    <meta name="author" content="Saymon Silva" />
+    <meta name="theme-color" content="#0f172a" />
+    <meta property="og:title" content="Saymon Silva | Desenvolvedor Web" />
+    <meta
+      property="og:description"
+      content="Criação de sites modernos, rápidos e responsivos para marcas, negócios locais e projetos digitais."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <div class="container">
+          <nav class="nav">
+            <a class="brand" href="#home" aria-label="Ir para o topo">
+              <span class="brand-mark">SS</span>
+              <span class="brand-text">Saymon Silva</span>
+            </a>
+
+            <button
+              class="nav-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="nav-menu"
+            >
+              <span></span>
+              <span></span>
+            </button>
+
+            <div class="nav-menu" id="nav-menu">
+              <a href="#sobre">Sobre</a>
+              <a href="#portfolio">Portfólio</a>
+              <a href="#servicos">Serviços</a>
+              <a href="#contato">Contato</a>
+              <a class="button button-primary button-small" href="#contato"
+                >Solicitar orçamento</a
+              >
+            </div>
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero section" id="home">
+          <div class="container hero-grid">
+            <div class="hero-copy reveal">
+              <p class="eyebrow">Desenvolvedor web freelance</p>
+              <h1>
+                Sites elegantes, rápidos e pensados para gerar confiança desde o
+                primeiro clique.
+              </h1>
+              <p class="hero-text">
+                Crio landing pages, websites institucionais e experiências
+                digitais com design moderno, SEO básico e foco real em
+                performance e conversão.
+              </p>
+
+              <div class="hero-actions">
+                <a class="button button-primary" href="#contato"
+                  >Solicitar orçamento</a
+                >
+                <a class="button button-secondary" href="#portfolio"
+                  >Ver projetos</a
+                >
+              </div>
+
+              <ul class="hero-highlights">
+                <li>Desenvolvimento web sob medida</li>
+                <li>Landing pages de alta conversão</li>
+                <li>Layouts responsivos e modernos</li>
+              </ul>
+            </div>
+
+            <div class="hero-panel reveal">
+              <div class="hero-card hero-card-main">
+                <span class="card-label">Entrega com foco em resultado</span>
+                <strong>Do briefing ao lançamento com visual profissional.</strong>
+                <p>
+                  Estrutura clara, performance rápida e interface preparada para
+                  transmitir autoridade.
+                </p>
+              </div>
+
+              <div class="hero-stats">
+                <article class="stat-card">
+                  <strong>100%</strong>
+                  <span>Responsivo</span>
+                </article>
+                <article class="stat-card">
+                  <strong>SEO</strong>
+                  <span>Base otimizada</span>
+                </article>
+                <article class="stat-card">
+                  <strong>UX</strong>
+                  <span>Navegação intuitiva</span>
+                </article>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section-surface" id="sobre">
+          <div class="container">
+            <div class="section-heading reveal">
+              <p class="eyebrow">Sobre mim</p>
+              <h2>Uma presença digital bem construída começa com clareza.</h2>
+              <p>
+                Desenvolvo interfaces que equilibram estética, velocidade e
+                organização, para que cada projeto tenha boa apresentação e seja
+                simples de manter.
+              </p>
+            </div>
+
+            <div class="about-grid">
+              <article class="about-card reveal">
+                <h3>Perfil profissional</h3>
+                <p>
+                  Trabalho na criação de sites com atenção aos detalhes visuais,
+                  boa experiência em dispositivos móveis e código limpo para
+                  facilitar evoluções futuras.
+                </p>
+              </article>
+
+              <article class="about-card reveal">
+                <h3>Tecnologias</h3>
+                <div class="chip-list" id="tech-list"></div>
+              </article>
+
+              <article class="about-card reveal">
+                <h3>Diferenciais</h3>
+                <ul class="check-list">
+                  <li>Rapidez na execução e comunicação objetiva</li>
+                  <li>Design atual com hierarquia visual forte</li>
+                  <li>Estrutura pensada para SEO e responsividade</li>
+                  <li>Fácil atualização de conteúdo e portfólio</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="portfolio">
+          <div class="container">
+            <div class="section-heading reveal">
+              <p class="eyebrow">Portfólio</p>
+              <h2>Projetos reais apresentados com estilo, contexto e navegação direta.</h2>
+              <p>
+                Aqui estão alguns modelos de site criados para nichos diferentes.
+                Cada card abre o projeto correspondente para visualização.
+              </p>
+            </div>
+
+            <div class="portfolio-grid" id="portfolio-grid"></div>
+          </div>
+        </section>
+
+        <section class="section section-surface" id="servicos">
+          <div class="container">
+            <div class="section-heading reveal">
+              <p class="eyebrow">Serviços</p>
+              <h2>Soluções diretas para negócios, profissionais e marcas.</h2>
+              <p>
+                Trabalho com formatos flexíveis para adaptar o projeto ao estágio
+                do cliente, desde páginas objetivas até sites mais completos.
+              </p>
+            </div>
+
+            <div class="services-grid" id="services-grid"></div>
+            <div class="work-modes reveal">
+              <article class="work-mode-card">
+                <span>Projeto fechado</span>
+                <p>Ideal para landing pages e sites com escopo bem definido.</p>
+              </article>
+              <article class="work-mode-card">
+                <span>Sprint pontual</span>
+                <p>Perfeito para ajustes visuais, melhorias e novas seções.</p>
+              </article>
+              <article class="work-mode-card">
+                <span>Suporte contínuo</span>
+                <p>Para evoluir o site com consistência ao longo do tempo.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="contato">
+          <div class="container contact-grid">
+            <div class="contact-copy reveal">
+              <p class="eyebrow">Contato</p>
+              <h2>Vamos conversar sobre o seu próximo projeto?</h2>
+              <p>
+                Envie uma mensagem com a sua ideia, prazo ou objetivo. O
+                formulário prepara o email automaticamente e também deixei canais
+                diretos para contato rápido.
+              </p>
+
+              <div class="contact-links" id="social-links"></div>
+
+              <div class="direct-links">
+                <a class="button button-primary" id="whatsapp-link" href="#"
+                  >Falar no WhatsApp</a
+                >
+                <a class="button button-secondary" id="email-link" href="#"
+                  >Enviar email direto</a
+                >
+              </div>
+            </div>
+
+            <form class="contact-form reveal" id="contact-form">
+              <label>
+                Nome
+                <input type="text" name="name" placeholder="O seu nome" required />
+              </label>
+
+              <label>
+                Email
+                <input
+                  type="email"
+                  name="email"
+                  placeholder="voce@email.com"
+                  required
+                />
+              </label>
+
+              <label>
+                Mensagem
+                <textarea
+                  name="message"
+                  rows="6"
+                  placeholder="Fale um pouco sobre o projeto, serviço desejado e prazo."
+                  required
+                ></textarea>
+              </label>
+
+              <button class="button button-primary" type="submit">
+                Enviar mensagem
+              </button>
+              <p class="form-note" id="form-note">
+                O envio abre o seu cliente de email padrão com a mensagem pronta.
+              </p>
+            </form>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container footer-content">
+          <p>© <span id="current-year"></span> Saymon Silva. Todos os direitos reservados.</p>
+          <a href="#home">Voltar ao topo</a>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
